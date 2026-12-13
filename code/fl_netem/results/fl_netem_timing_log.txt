@@ -1,0 +1,128 @@
+Baseline | client4-1  | client 4 round 1: train_time=0.1656s samples=31397
+Baseline | client4-1  | client 4 round 2: train_time=0.1539s samples=31397
+Baseline | client4-1  | client 4 round 3: train_time=0.1485s samples=31397
+Baseline | client4-1  | client 4 round 4: train_time=0.1447s samples=31397
+Baseline | client4-1  | client 4 round 5: train_time=0.1577s samples=31397
+Baseline | server-1   | ping RTT (ms): {'172.28.0.11': 2.537, '172.28.0.12': 2.634, '172.28.0.13': 2.746, '172.28.0.14': 2.74}
+Baseline | server-1   | round 1: round_time=0.2149s train_time=0.1656s comm_time=0.0493s payload_bytes=58688 wire_bytes=63119
+Baseline | server-1   | round 1: accuracy=0.6555 macro_f1=0.5617 weighted_f1=0.6169
+Baseline | server-1   | round 2: round_time=0.1791s train_time=0.1564s comm_time=0.0227s payload_bytes=58688 wire_bytes=62013
+Baseline | server-1   | round 2: accuracy=0.6820 macro_f1=0.5950 weighted_f1=0.6492
+Baseline | server-1   | round 3: round_time=0.1853s train_time=0.1608s comm_time=0.0246s payload_bytes=58688 wire_bytes=62624
+Baseline | server-1   | round 3: accuracy=0.6953 macro_f1=0.6096 weighted_f1=0.6640
+Baseline | server-1   | round 4: round_time=0.1750s train_time=0.1588s comm_time=0.0161s payload_bytes=58688 wire_bytes=62226
+Baseline | server-1   | round 4: accuracy=0.7035 macro_f1=0.6197 weighted_f1=0.6741
+Baseline | server-1   | round 5: round_time=0.1809s train_time=0.1647s comm_time=0.0162s payload_bytes=58688 wire_bytes=62066
+Baseline | server-1   | round 5: accuracy=0.7131 macro_f1=0.6328 weighted_f1=0.6873
+Baseline | server-1   | total training time: 1.227s
+Baseline | client2-1  | client 2 round 1: train_time=0.1645s samples=31397
+Baseline | client2-1  | client 2 round 2: train_time=0.1564s samples=31397
+Baseline | client2-1  | client 2 round 3: train_time=0.1492s samples=31397
+Baseline | client2-1  | client 2 round 4: train_time=0.1537s samples=31397
+Baseline | client2-1  | client 2 round 5: train_time=0.1647s samples=31397
+Baseline | client3-1  | client 3 round 1: train_time=0.1596s samples=31397
+Baseline | client3-1  | client 3 round 2: train_time=0.1472s samples=31397
+Baseline | client3-1  | client 3 round 3: train_time=0.1608s samples=31397
+Baseline | client3-1  | client 3 round 4: train_time=0.1494s samples=31397
+Baseline | client3-1  | client 3 round 5: train_time=0.1587s samples=31397
+Baseline | client1-1  | client 1 round 1: train_time=0.1636s samples=31397
+Baseline | client1-1  | client 1 round 2: train_time=0.1488s samples=31397
+Baseline | client1-1  | client 1 round 3: train_time=0.1571s samples=31397
+Baseline | client1-1  | client 1 round 4: train_time=0.1588s samples=31397
+Baseline | client1-1  | client 1 round 5: train_time=0.1581s samples=31397
+Low bandwidth | client2-1  | client 2 round 1: train_time=0.2584s samples=31397
+Low bandwidth | client2-1  | client 2 round 2: train_time=0.1563s samples=31397
+Low bandwidth | client2-1  | client 2 round 3: train_time=0.1448s samples=31397
+Low bandwidth | client2-1  | client 2 round 4: train_time=0.1478s samples=31397
+Low bandwidth | client2-1  | client 2 round 5: train_time=0.1585s samples=31397
+Low bandwidth | server-1   | ping RTT (ms): {'172.28.0.11': 4.448, '172.28.0.12': 4.606, '172.28.0.13': 4.648, '172.28.0.14': 4.701}
+Low bandwidth | server-1   | round 1: round_time=0.6658s train_time=0.2584s comm_time=0.4075s payload_bytes=58688 wire_bytes=64940
+Low bandwidth | server-1   | round 1: accuracy=0.6555 macro_f1=0.5617 weighted_f1=0.6169
+Low bandwidth | server-1   | round 2: round_time=0.3008s train_time=0.1563s comm_time=0.1444s payload_bytes=58688 wire_bytes=64686
+Low bandwidth | server-1   | round 2: accuracy=0.6820 macro_f1=0.5950 weighted_f1=0.6492
+Low bandwidth | server-1   | round 3: round_time=0.2833s train_time=0.1448s comm_time=0.1385s payload_bytes=58688 wire_bytes=64454
+Low bandwidth | server-1   | round 3: accuracy=0.6953 macro_f1=0.6096 weighted_f1=0.6640
+Low bandwidth | server-1   | round 4: round_time=0.2941s train_time=0.1508s comm_time=0.1433s payload_bytes=58688 wire_bytes=64686
+Low bandwidth | server-1   | round 4: accuracy=0.7035 macro_f1=0.6197 weighted_f1=0.6741
+Low bandwidth | server-1   | round 5: round_time=0.3009s train_time=0.1636s comm_time=0.1373s payload_bytes=58688 wire_bytes=63697
+Low bandwidth | server-1   | round 5: accuracy=0.7131 macro_f1=0.6328 weighted_f1=0.6873
+Low bandwidth | server-1   | total training time: 2.179s
+Low bandwidth | client3-1  | client 3 round 1: train_time=0.2064s samples=31397
+Low bandwidth | client3-1  | client 3 round 2: train_time=0.1560s samples=31397
+Low bandwidth | client3-1  | client 3 round 3: train_time=0.1447s samples=31397
+Low bandwidth | client3-1  | client 3 round 4: train_time=0.1469s samples=31397
+Low bandwidth | client3-1  | client 3 round 5: train_time=0.1626s samples=31397
+Low bandwidth | client4-1  | client 4 round 1: train_time=0.1935s samples=31397
+Low bandwidth | client4-1  | client 4 round 2: train_time=0.1526s samples=31397
+Low bandwidth | client4-1  | client 4 round 3: train_time=0.1447s samples=31397
+Low bandwidth | client4-1  | client 4 round 4: train_time=0.1508s samples=31397
+Low bandwidth | client4-1  | client 4 round 5: train_time=0.1636s samples=31397
+Low bandwidth | client1-1  | client 1 round 1: train_time=0.2154s samples=31397
+Low bandwidth | client1-1  | client 1 round 2: train_time=0.1545s samples=31397
+Low bandwidth | client1-1  | client 1 round 3: train_time=0.1447s samples=31397
+Low bandwidth | client1-1  | client 1 round 4: train_time=0.1461s samples=31397
+Low bandwidth | client1-1  | client 1 round 5: train_time=0.1596s samples=31397
+High latency | client1-1  | client 1 round 1: train_time=0.1615s samples=31397
+High latency | client1-1  | client 1 round 2: train_time=0.1471s samples=31397
+High latency | client1-1  | client 1 round 3: train_time=0.1469s samples=31397
+High latency | client1-1  | client 1 round 4: train_time=0.1523s samples=31397
+High latency | client1-1  | client 1 round 5: train_time=0.1663s samples=31397
+High latency | client3-1  | client 3 round 1: train_time=0.1628s samples=31397
+High latency | client3-1  | client 3 round 2: train_time=0.1505s samples=31397
+High latency | client3-1  | client 3 round 3: train_time=0.1452s samples=31397
+High latency | client3-1  | client 3 round 4: train_time=0.1508s samples=31397
+High latency | client3-1  | client 3 round 5: train_time=0.1671s samples=31397
+High latency | client2-1  | client 2 round 1: train_time=0.1654s samples=31397
+High latency | client2-1  | client 2 round 2: train_time=0.1486s samples=31397
+High latency | client2-1  | client 2 round 3: train_time=0.1458s samples=31397
+High latency | client2-1  | client 2 round 4: train_time=0.1524s samples=31397
+High latency | client2-1  | client 2 round 5: train_time=0.1747s samples=31397
+High latency | client4-1  | client 4 round 1: train_time=0.1675s samples=31397
+High latency | client4-1  | client 4 round 2: train_time=0.1467s samples=31397
+High latency | client4-1  | client 4 round 3: train_time=0.1460s samples=31397
+High latency | client4-1  | client 4 round 4: train_time=0.1586s samples=31397
+High latency | client4-1  | client 4 round 5: train_time=0.1741s samples=31397
+High latency | server-1   | ping RTT (ms): {'172.28.0.11': 202.911, '172.28.0.12': 204.463, '172.28.0.13': 204.123, '172.28.0.14': 203.335}
+High latency | server-1   | round 1: round_time=0.4580s train_time=0.1675s comm_time=0.2905s payload_bytes=58688 wire_bytes=63154
+High latency | server-1   | round 1: accuracy=0.6555 macro_f1=0.5617 weighted_f1=0.6169
+High latency | server-1   | round 2: round_time=0.3646s train_time=0.1505s comm_time=0.2141s payload_bytes=58688 wire_bytes=63484
+High latency | server-1   | round 2: accuracy=0.6820 macro_f1=0.5950 weighted_f1=0.6492
+High latency | server-1   | round 3: round_time=0.3589s train_time=0.1469s comm_time=0.2120s payload_bytes=58688 wire_bytes=64802
+High latency | server-1   | round 3: accuracy=0.6953 macro_f1=0.6096 weighted_f1=0.6640
+High latency | server-1   | round 4: round_time=0.3798s train_time=0.1586s comm_time=0.2212s payload_bytes=58688 wire_bytes=64268
+High latency | server-1   | round 4: accuracy=0.7035 macro_f1=0.6197 weighted_f1=0.6741
+High latency | server-1   | round 5: round_time=0.3899s train_time=0.1747s comm_time=0.2152s payload_bytes=58688 wire_bytes=63761
+High latency | server-1   | round 5: accuracy=0.7131 macro_f1=0.6328 weighted_f1=0.6873
+High latency | server-1   | total training time: 2.299s
+Combined | client3-1  | client 3 round 1: train_time=0.1529s samples=31397
+Combined | client3-1  | client 3 round 2: train_time=0.2107s samples=31397
+Combined | client3-1  | client 3 round 3: train_time=0.1546s samples=31397
+Combined | client3-1  | client 3 round 4: train_time=0.1500s samples=31397
+Combined | client3-1  | client 3 round 5: train_time=0.1517s samples=31397
+Combined | server-1   | ping RTT (ms): {'172.28.0.11': 204.516, '172.28.0.12': 203.391, '172.28.0.13': 203.748, '172.28.0.14': 204.472}
+Combined | server-1   | round 1: round_time=0.5530s train_time=0.1633s comm_time=0.3897s payload_bytes=58688 wire_bytes=62984
+Combined | server-1   | round 1: accuracy=0.6555 macro_f1=0.5617 weighted_f1=0.6169
+Combined | server-1   | round 2: round_time=0.5748s train_time=0.2107s comm_time=0.3641s payload_bytes=58688 wire_bytes=63392
+Combined | server-1   | round 2: accuracy=0.6820 macro_f1=0.5950 weighted_f1=0.6492
+Combined | server-1   | round 3: round_time=0.4962s train_time=0.1578s comm_time=0.3384s payload_bytes=58688 wire_bytes=64052
+Combined | server-1   | round 3: accuracy=0.6953 macro_f1=0.6096 weighted_f1=0.6640
+Combined | server-1   | round 4: round_time=0.4931s train_time=0.1532s comm_time=0.3399s payload_bytes=58688 wire_bytes=64250
+Combined | server-1   | round 4: accuracy=0.7035 macro_f1=0.6197 weighted_f1=0.6741
+Combined | server-1   | round 5: round_time=0.4922s train_time=0.1542s comm_time=0.3380s payload_bytes=58688 wire_bytes=64752
+Combined | server-1   | round 5: accuracy=0.7131 macro_f1=0.6328 weighted_f1=0.6873
+Combined | server-1   | total training time: 3.010s
+Combined | client4-1  | client 4 round 1: train_time=0.1567s samples=31397
+Combined | client4-1  | client 4 round 2: train_time=0.2040s samples=31397
+Combined | client4-1  | client 4 round 3: train_time=0.1554s samples=31397
+Combined | client4-1  | client 4 round 4: train_time=0.1501s samples=31397
+Combined | client4-1  | client 4 round 5: train_time=0.1542s samples=31397
+Combined | client1-1  | client 1 round 1: train_time=0.1552s samples=31397
+Combined | client1-1  | client 1 round 2: train_time=0.1955s samples=31397
+Combined | client1-1  | client 1 round 3: train_time=0.1520s samples=31397
+Combined | client1-1  | client 1 round 4: train_time=0.1501s samples=31397
+Combined | client1-1  | client 1 round 5: train_time=0.1505s samples=31397
+Combined | client2-1  | client 2 round 1: train_time=0.1633s samples=31397
+Combined | client2-1  | client 2 round 2: train_time=0.1939s samples=31397
+Combined | client2-1  | client 2 round 3: train_time=0.1578s samples=31397
+Combined | client2-1  | client 2 round 4: train_time=0.1532s samples=31397
+Combined | client2-1  | client 2 round 5: train_time=0.1489s samples=31397

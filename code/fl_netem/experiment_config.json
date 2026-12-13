@@ -1,0 +1,36 @@
+{
+    "dataset": "ML-EdgeIIoT-dataset.csv (duplicates removed)",
+    "test_size": 0.2,
+    "random_state": 42,
+    "num_clients": 4,
+    "num_rounds": 5,
+    "strategy": "FedAvg",
+    "flower_version": "1.46.0",
+    "model": "SGDClassifier(loss=log_loss, learning_rate=constant, eta0=0.001, random_state=42)",
+    "server_ip": "172.28.0.10",
+    "client_ips": [
+        "172.28.0.11",
+        "172.28.0.12",
+        "172.28.0.13",
+        "172.28.0.14"
+    ],
+    "network_tool": "tc netem (delay + rate on each client link, both directions)",
+    "conditions": {
+        "Baseline": {
+            "bandwidth_mbps": 100,
+            "latency_ms": 1
+        },
+        "Low bandwidth": {
+            "bandwidth_mbps": 1,
+            "latency_ms": 1
+        },
+        "High latency": {
+            "bandwidth_mbps": 100,
+            "latency_ms": 100
+        },
+        "Combined": {
+            "bandwidth_mbps": 1,
+            "latency_ms": 100
+        }
+    }
+}

@@ -1,0 +1,355 @@
+client1-1  | tc qdisc del dev eth0 root 2>/dev/null || true
+client1-1  | tc qdisc add dev eth0 root netem delay 100ms rate 100mbit limit 100000
+client1-1  | qdisc netem 800a: root refcnt 9 limit 100000 delay 100ms rate 100Mbit seed 2527099375071237455
+client1-1  |  Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+client1-1  |  backlog 0b 0p requeues 0
+client1-1  | 
+client1-1  | [93mWARNING [0m:   DEPRECATED FEATURE: flwr.client.start_client() is deprecated.
+client1-1  | 	Instead, use the `flower-supernode` CLI command to start a SuperNode as shown below:
+client1-1  | 
+client1-1  | 		$ flower-supernode --insecure --superlink='<IP>:<PORT>'
+client1-1  | 
+client1-1  | 	To view all available options, run:
+client1-1  | 
+client1-1  | 		$ flower-supernode --help
+client1-1  | 
+client1-1  | 	Using `start_client()` is deprecated.
+client1-1  | 
+client1-1  |             This is a deprecated feature. It will be removed
+client1-1  |             entirely in future versions of Flower.
+client1-1  |         
+client1-1  | [92mINFO [0m:      
+client1-1  | [92mINFO [0m:      Received: train message 5923d926-5bea-40b8-9722-9c8a6cf77372
+client1-1  | client 1 round 1: train_time=0.1615s samples=31397
+client1-1  | [92mINFO [0m:      Sent reply
+client1-1  | [92mINFO [0m:      
+client1-1  | [92mINFO [0m:      Received: train message a4172001-55f7-4f44-bd65-0b55cb31839f
+client1-1  | client 1 round 2: train_time=0.1471s samples=31397
+client1-1  | [92mINFO [0m:      Sent reply
+client1-1  | [92mINFO [0m:      
+client1-1  | [92mINFO [0m:      Received: train message 6174e080-85cd-40e3-aece-c8619d42be5e
+client1-1  | client 1 round 3: train_time=0.1469s samples=31397
+client1-1  | [92mINFO [0m:      Sent reply
+client1-1  | [92mINFO [0m:      
+client1-1  | [92mINFO [0m:      Received: train message 4c109ed3-1889-4d61-8708-586a4a99d90b
+client1-1  | client 1 round 4: train_time=0.1523s samples=31397
+client1-1  | [92mINFO [0m:      Sent reply
+client1-1  | [92mINFO [0m:      
+client1-1  | [92mINFO [0m:      Received: train message 86892411-81d1-4236-966c-50e8ba337188
+client1-1  | client 1 round 5: train_time=0.1663s samples=31397
+client1-1  | [92mINFO [0m:      Sent reply
+client1-1  | [92mINFO [0m:      
+client1-1  | [92mINFO [0m:      Received: reconnect message cc47ed9b-5aab-4425-ac60-af5deb235482
+client1-1  | [92mINFO [0m:      Disconnect and shut down
+client1-1  | client 1 finished, tx_bytes=44931 rx_bytes=49300
+client1-1  | qdisc netem 800a: root refcnt 9 limit 100000 delay 100ms rate 100Mbit seed 2527099375071237455
+client1-1  |  Sent 45903 bytes 85 pkt (dropped 0, overlimits 0 requeues 0) 
+client1-1  |  backlog 360b 5p requeues 0
+client1-1  | 
+client3-1  | tc qdisc del dev eth0 root 2>/dev/null || true
+client3-1  | tc qdisc add dev eth0 root netem delay 100ms rate 100mbit limit 100000
+client3-1  | qdisc netem 800b: root refcnt 9 limit 100000 delay 100ms rate 100Mbit seed 6566341876754477975
+client3-1  |  Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+client3-1  |  backlog 0b 0p requeues 0
+client3-1  | 
+client3-1  | [93mWARNING [0m:   DEPRECATED FEATURE: flwr.client.start_client() is deprecated.
+client3-1  | 	Instead, use the `flower-supernode` CLI command to start a SuperNode as shown below:
+client3-1  | 
+client3-1  | 		$ flower-supernode --insecure --superlink='<IP>:<PORT>'
+client3-1  | 
+client3-1  | 	To view all available options, run:
+client3-1  | 
+client3-1  | 		$ flower-supernode --help
+client3-1  | 
+client3-1  | 	Using `start_client()` is deprecated.
+client3-1  | 
+client3-1  |             This is a deprecated feature. It will be removed
+client3-1  |             entirely in future versions of Flower.
+client3-1  |         
+client3-1  | [92mINFO [0m:      
+client3-1  | [92mINFO [0m:      Received: train message daf3d956-b859-488b-b105-baa3ff11402b
+client3-1  | client 3 round 1: train_time=0.1628s samples=31397
+client3-1  | [92mINFO [0m:      Sent reply
+client3-1  | [92mINFO [0m:      
+client3-1  | [92mINFO [0m:      Received: train message f4296d99-5972-4898-86de-af9630a6e60a
+client3-1  | client 3 round 2: train_time=0.1505s samples=31397
+client3-1  | [92mINFO [0m:      Sent reply
+client3-1  | [92mINFO [0m:      
+client3-1  | [92mINFO [0m:      Received: train message d189978d-0907-41ec-9a15-44e00b9a43f8
+client3-1  | client 3 round 3: train_time=0.1452s samples=31397
+client3-1  | [92mINFO [0m:      Sent reply
+client3-1  | [92mINFO [0m:      
+client3-1  | [92mINFO [0m:      Received: train message 41eb20f6-7bef-4d1d-a6c9-7800aef9c4a7
+client3-1  | client 3 round 4: train_time=0.1508s samples=31397
+client3-1  | [92mINFO [0m:      Sent reply
+client3-1  | [92mINFO [0m:      
+client3-1  | [92mINFO [0m:      Received: train message e00fc2f8-d831-4b93-a43c-6dbcdd8feda5
+client3-1  | client 3 round 5: train_time=0.1671s samples=31397
+client3-1  | [92mINFO [0m:      Sent reply
+client3-1  | [92mINFO [0m:      
+client3-1  | [92mINFO [0m:      Received: reconnect message 301ab56c-ef42-498e-ba5e-b3f2618ce60e
+client3-1  | [92mINFO [0m:      Disconnect and shut down
+client3-1  | client 3 finished, tx_bytes=45304 rx_bytes=49272
+client3-1  | qdisc netem 800b: root refcnt 9 limit 100000 delay 100ms rate 100Mbit seed 6566341876754477975
+client3-1  |  Sent 46276 bytes 90 pkt (dropped 0, overlimits 0 requeues 0) 
+client3-1  |  backlog 132b 2p requeues 0
+client3-1  | 
+client2-1  | tc qdisc del dev eth0 root 2>/dev/null || true
+client2-1  | tc qdisc add dev eth0 root netem delay 100ms rate 100mbit limit 100000
+client2-1  | qdisc netem 8009: root refcnt 9 limit 100000 delay 100ms rate 100Mbit seed 9259831751237051200
+client2-1  |  Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+client2-1  |  backlog 0b 0p requeues 0
+client2-1  | 
+client2-1  | [93mWARNING [0m:   DEPRECATED FEATURE: flwr.client.start_client() is deprecated.
+client2-1  | 	Instead, use the `flower-supernode` CLI command to start a SuperNode as shown below:
+client2-1  | 
+client2-1  | 		$ flower-supernode --insecure --superlink='<IP>:<PORT>'
+client2-1  | 
+client2-1  | 	To view all available options, run:
+client2-1  | 
+client2-1  | 		$ flower-supernode --help
+client2-1  | 
+client2-1  | 	Using `start_client()` is deprecated.
+client2-1  | 
+client2-1  |             This is a deprecated feature. It will be removed
+client2-1  |             entirely in future versions of Flower.
+client2-1  |         
+client2-1  | [92mINFO [0m:      
+client2-1  | [92mINFO [0m:      Received: train message ac7a2051-78cd-4786-b5c5-0aa34b5a67b2
+client2-1  | client 2 round 1: train_time=0.1654s samples=31397
+client2-1  | [92mINFO [0m:      Sent reply
+client2-1  | [92mINFO [0m:      
+client2-1  | [92mINFO [0m:      Received: train message 107fbb85-b5e3-4e7d-83c2-156f2447cf17
+client2-1  | client 2 round 2: train_time=0.1486s samples=31397
+client2-1  | [92mINFO [0m:      Sent reply
+client2-1  | [92mINFO [0m:      
+client2-1  | [92mINFO [0m:      Received: train message 72556bce-3b66-4267-8a74-0a84d1d2dfff
+client2-1  | client 2 round 3: train_time=0.1458s samples=31397
+client2-1  | [92mINFO [0m:      Sent reply
+client2-1  | [92mINFO [0m:      
+client2-1  | [92mINFO [0m:      Received: train message 024cca9c-7706-4051-be9e-eafde5e04a93
+client2-1  | client 2 round 4: train_time=0.1524s samples=31397
+client2-1  | [92mINFO [0m:      Sent reply
+client2-1  | [92mINFO [0m:      
+client2-1  | [92mINFO [0m:      Received: train message 794f7882-cf16-4647-b552-dd32aaf22b1a
+client2-1  | client 2 round 5: train_time=0.1747s samples=31397
+client2-1  | [92mINFO [0m:      Sent reply
+client2-1  | [92mINFO [0m:      
+client2-1  | [92mINFO [0m:      Received: reconnect message 34c0a2ae-14c0-408a-9426-c3924c75b3b0
+client2-1  | [92mINFO [0m:      Disconnect and shut down
+client2-1  | client 2 finished, tx_bytes=44825 rx_bytes=49038
+client2-1  | qdisc netem 8009: root refcnt 9 limit 100000 delay 100ms rate 100Mbit seed 9259831751237051200
+client2-1  |  Sent 45797 bytes 83 pkt (dropped 0, overlimits 0 requeues 0) 
+client2-1  |  backlog 158b 2p requeues 0
+client2-1  | 
+client4-1  | tc qdisc del dev eth0 root 2>/dev/null || true
+client4-1  | tc qdisc add dev eth0 root netem delay 100ms rate 100mbit limit 100000
+client4-1  | qdisc netem 800c: root refcnt 9 limit 100000 delay 100ms rate 100Mbit seed 1663532409814912131
+client4-1  |  Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+client4-1  |  backlog 0b 0p requeues 0
+client4-1  | 
+client4-1  | [93mWARNING [0m:   DEPRECATED FEATURE: flwr.client.start_client() is deprecated.
+client4-1  | 	Instead, use the `flower-supernode` CLI command to start a SuperNode as shown below:
+client4-1  | 
+client4-1  | 		$ flower-supernode --insecure --superlink='<IP>:<PORT>'
+client4-1  | 
+client4-1  | 	To view all available options, run:
+client4-1  | 
+client4-1  | 		$ flower-supernode --help
+client4-1  | 
+client4-1  | 	Using `start_client()` is deprecated.
+client4-1  | 
+client4-1  |             This is a deprecated feature. It will be removed
+client4-1  |             entirely in future versions of Flower.
+client4-1  |         
+client4-1  | [92mINFO [0m:      
+client4-1  | [92mINFO [0m:      Received: train message 8ad3f6d9-a01f-4547-941c-e3a5958c4d4c
+client4-1  | client 4 round 1: train_time=0.1675s samples=31397
+client4-1  | [92mINFO [0m:      Sent reply
+client4-1  | [92mINFO [0m:      
+client4-1  | [92mINFO [0m:      Received: train message c8a2b806-d8b1-44ea-a421-0e798e3c597c
+client4-1  | client 4 round 2: train_time=0.1467s samples=31397
+client4-1  | [92mINFO [0m:      Sent reply
+client4-1  | [92mINFO [0m:      
+client4-1  | [92mINFO [0m:      Received: train message 88790564-0a05-4a68-bfd9-4fe53aec988c
+client4-1  | client 4 round 3: train_time=0.1460s samples=31397
+client4-1  | [92mINFO [0m:      Sent reply
+client4-1  | [92mINFO [0m:      
+client4-1  | [92mINFO [0m:      Received: train message 9e1407cf-ec09-4f06-826f-473aadef800f
+client4-1  | client 4 round 4: train_time=0.1586s samples=31397
+client4-1  | [92mINFO [0m:      Sent reply
+client4-1  | [92mINFO [0m:      
+client4-1  | [92mINFO [0m:      Received: train message 6cf013a6-be1c-4ab7-bc32-547977989952
+client4-1  | client 4 round 5: train_time=0.1741s samples=31397
+client4-1  | [92mINFO [0m:      Sent reply
+client4-1  | [92mINFO [0m:      
+client4-1  | [92mINFO [0m:      Received: reconnect message 73121f58-5d8e-4a67-8e89-999a0c2bc516
+client4-1  | [92mINFO [0m:      Disconnect and shut down
+client4-1  | client 4 finished, tx_bytes=45155 rx_bytes=49256
+client4-1  | qdisc netem 800c: root refcnt 9 limit 100000 delay 100ms rate 100Mbit seed 1663532409814912131
+client4-1  |  Sent 46219 bytes 89 pkt (dropped 0, overlimits 0 requeues 0) 
+client4-1  |  backlog 215b 3p requeues 0
+client4-1  | 
+server-1   | Condition: High latency | bandwidth 100 Mbit/s | latency 100 ms
+server-1   | tc qdisc del dev eth0 root 2>/dev/null || true
+server-1   | tc qdisc add dev eth0 root handle 1: htb default 99
+server-1   | tc class add dev eth0 parent 1: classid 1:99 htb rate 10gbit quantum 60000
+server-1   | tc class add dev eth0 parent 1: classid 1:11 htb rate 10gbit quantum 60000
+server-1   | tc qdisc add dev eth0 parent 1:11 handle 11: netem delay 100ms rate 100mbit limit 100000
+server-1   | tc filter add dev eth0 protocol ip parent 1: prio 1 u32 match ip dst 172.28.0.11/32 flowid 1:11
+server-1   | tc class add dev eth0 parent 1: classid 1:12 htb rate 10gbit quantum 60000
+server-1   | tc qdisc add dev eth0 parent 1:12 handle 12: netem delay 100ms rate 100mbit limit 100000
+server-1   | tc filter add dev eth0 protocol ip parent 1: prio 1 u32 match ip dst 172.28.0.12/32 flowid 1:12
+server-1   | tc class add dev eth0 parent 1: classid 1:13 htb rate 10gbit quantum 60000
+server-1   | tc qdisc add dev eth0 parent 1:13 handle 13: netem delay 100ms rate 100mbit limit 100000
+server-1   | tc filter add dev eth0 protocol ip parent 1: prio 1 u32 match ip dst 172.28.0.13/32 flowid 1:13
+server-1   | tc class add dev eth0 parent 1: classid 1:14 htb rate 10gbit quantum 60000
+server-1   | tc qdisc add dev eth0 parent 1:14 handle 14: netem delay 100ms rate 100mbit limit 100000
+server-1   | tc filter add dev eth0 protocol ip parent 1: prio 1 u32 match ip dst 172.28.0.14/32 flowid 1:14
+server-1   | qdisc htb 1: root refcnt 9 r2q 10 default 0x99 direct_packets_stat 0 direct_qlen 1000
+server-1   |  Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+server-1   |  backlog 0b 0p requeues 0
+server-1   | qdisc netem 14: parent 1:14 limit 100000 delay 100ms rate 100Mbit seed 3879676025682930975
+server-1   |  Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+server-1   |  backlog 0b 0p requeues 0
+server-1   | qdisc netem 12: parent 1:12 limit 100000 delay 100ms rate 100Mbit seed 4105714006824568679
+server-1   |  Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+server-1   |  backlog 0b 0p requeues 0
+server-1   | qdisc netem 11: parent 1:11 limit 100000 delay 100ms rate 100Mbit seed 16296595349935334008
+server-1   |  Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+server-1   |  backlog 0b 0p requeues 0
+server-1   | qdisc netem 13: parent 1:13 limit 100000 delay 100ms rate 100Mbit seed 1860083396163703580
+server-1   |  Sent 0 bytes 0 pkt (dropped 0, overlimits 0 requeues 0) 
+server-1   |  backlog 0b 0p requeues 0
+server-1   | 
+server-1   | [93mWARNING [0m:   DEPRECATED FEATURE: flwr.server.start_server() is deprecated.
+server-1   | 	Instead, use the `flower-superlink` CLI command to start a SuperLink as shown below:
+server-1   | 
+server-1   | 		$ flower-superlink --insecure
+server-1   | 
+server-1   | 	To view usage and all available options, run:
+server-1   | 
+server-1   | 		$ flower-superlink --help
+server-1   | 
+server-1   | 	Using `start_server()` is deprecated.
+server-1   | 
+server-1   |             This is a deprecated feature. It will be removed
+server-1   |             entirely in future versions of Flower.
+server-1   |         
+server-1   | [92mINFO [0m:      Starting Flower server, config: num_rounds=5, no round_timeout
+server-1   | [92mINFO [0m:      Flower ECE: gRPC server running (5 rounds), SSL is disabled
+server-1   | [92mINFO [0m:      [INIT]
+server-1   | [92mINFO [0m:      Using initial global parameters provided by strategy
+server-1   | [92mINFO [0m:      Starting evaluation of initial global parameters
+server-1   | [92mINFO [0m:      initial parameters (loss, other metrics): 2.7079309023442444, {'accuracy': 0.0651952353653099, 'macro_f1': 0.012219133141349692, 'weighted_f1': 0.011984221243397947}
+server-1   | [92mINFO [0m:      
+server-1   | [92mINFO [0m:      [ROUND 1]
+server-1   | ping RTT (ms): {'172.28.0.11': 202.911, '172.28.0.12': 204.463, '172.28.0.13': 204.123, '172.28.0.14': 203.335}
+server-1   | [92mINFO [0m:      configure_fit: strategy sampled 4 clients (out of 4)
+server-1   | [92mINFO [0m:      aggregate_fit: received 4 results and 0 failures
+server-1   | [93mWARNING [0m:   No fit_metrics_aggregation_fn provided
+server-1   | round 1: round_time=0.4580s train_time=0.1675s comm_time=0.2905s payload_bytes=58688 wire_bytes=63154
+server-1   | round 1: accuracy=0.6555 macro_f1=0.5617 weighted_f1=0.6169
+server-1   | [92mINFO [0m:      fit progress: (1, 1.092775918693018, {'accuracy': 0.6554557615134722, 'macro_f1': 0.5617274296696552, 'weighted_f1': 0.6168734024354474}, 6.035150461000001)
+server-1   | [92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+server-1   | [92mINFO [0m:      
+server-1   | [92mINFO [0m:      [ROUND 2]
+server-1   | [92mINFO [0m:      configure_fit: strategy sampled 4 clients (out of 4)
+server-1   | [92mINFO [0m:      aggregate_fit: received 4 results and 0 failures
+server-1   | round 2: round_time=0.3646s train_time=0.1505s comm_time=0.2141s payload_bytes=58688 wire_bytes=63484
+server-1   | round 2: accuracy=0.6820 macro_f1=0.5950 weighted_f1=0.6492
+server-1   | [92mINFO [0m:      fit progress: (2, 0.9562440851612146, {'accuracy': 0.6820498120899421, 'macro_f1': 0.5949900469544304, 'weighted_f1': 0.6492482888712426}, 6.459550003000004)
+server-1   | [92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+server-1   | [92mINFO [0m:      
+server-1   | [92mINFO [0m:      [ROUND 3]
+server-1   | [92mINFO [0m:      configure_fit: strategy sampled 4 clients (out of 4)
+server-1   | [92mINFO [0m:      aggregate_fit: received 4 results and 0 failures
+server-1   | round 3: round_time=0.3589s train_time=0.1469s comm_time=0.2120s payload_bytes=58688 wire_bytes=64802
+server-1   | round 3: accuracy=0.6953 macro_f1=0.6096 weighted_f1=0.6640
+server-1   | [92mINFO [0m:      fit progress: (3, 0.8955845324701969, {'accuracy': 0.6953309127969934, 'macro_f1': 0.6096427907439728, 'weighted_f1': 0.6639513081586712}, 6.8878281280000095)
+server-1   | [92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+server-1   | [92mINFO [0m:      
+server-1   | [92mINFO [0m:      [ROUND 4]
+server-1   | [92mINFO [0m:      configure_fit: strategy sampled 4 clients (out of 4)
+server-1   | [92mINFO [0m:      aggregate_fit: received 4 results and 0 failures
+server-1   | round 4: round_time=0.3798s train_time=0.1586s comm_time=0.2212s payload_bytes=58688 wire_bytes=64268
+server-1   | [92mINFO [0m:      fit progress: (4, 0.859103827789132, {'accuracy': 0.703484298362953, 'macro_f1': 0.6196733264057559, 'weighted_f1': 0.6741184921368372}, 7.331554712000013)
+server-1   | [92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+server-1   | round 4: accuracy=0.7035 macro_f1=0.6197 weighted_f1=0.6741
+server-1   | [92mINFO [0m:      
+server-1   | [92mINFO [0m:      [ROUND 5]
+server-1   | [92mINFO [0m:      configure_fit: strategy sampled 4 clients (out of 4)
+server-1   | [92mINFO [0m:      aggregate_fit: received 4 results and 0 failures
+server-1   | round 5: round_time=0.3899s train_time=0.1747s comm_time=0.2152s payload_bytes=58688 wire_bytes=63761
+server-1   | round 5: accuracy=0.7131 macro_f1=0.6328 weighted_f1=0.6873
+server-1   | [92mINFO [0m:      fit progress: (5, 0.8339391547117113, {'accuracy': 0.713070896235429, 'macro_f1': 0.6327855645877626, 'weighted_f1': 0.6872914228294135}, 7.771171337000013)
+server-1   | [92mINFO [0m:      configure_evaluate: no clients selected, skipping evaluation
+server-1   | [92mINFO [0m:      
+server-1   | [92mINFO [0m:      [SUMMARY]
+server-1   | [92mINFO [0m:      Run finished 5 round(s) in 7.77s
+server-1   | [92mINFO [0m:      	History (loss, centralized):
+server-1   | [92mINFO [0m:      		round 0: 2.7079309023442444
+server-1   | [92mINFO [0m:      		round 1: 1.092775918693018
+server-1   | [92mINFO [0m:      		round 2: 0.9562440851612146
+server-1   | [92mINFO [0m:      		round 3: 0.8955845324701969
+server-1   | [92mINFO [0m:      		round 4: 0.859103827789132
+server-1   | [92mINFO [0m:      		round 5: 0.8339391547117113
+server-1   | [92mINFO [0m:      	History (metrics, centralized):
+server-1   | [92mINFO [0m:      	{'accuracy': [(0, 0.0651952353653099),
+server-1   | [92mINFO [0m:      	              (1, 0.6554557615134722),
+server-1   | [92mINFO [0m:      	              (2, 0.6820498120899421),
+server-1   | [92mINFO [0m:      	              (3, 0.6953309127969934),
+server-1   | [92mINFO [0m:      	              (4, 0.703484298362953),
+server-1   | [92mINFO [0m:      	              (5, 0.713070896235429)],
+server-1   | [92mINFO [0m:      	 'macro_f1': [(0, 0.012219133141349692),
+server-1   | [92mINFO [0m:      	              (1, 0.5617274296696552),
+server-1   | [92mINFO [0m:      	              (2, 0.5949900469544304),
+server-1   | [92mINFO [0m:      	              (3, 0.6096427907439728),
+server-1   | [92mINFO [0m:      	              (4, 0.6196733264057559),
+server-1   | [92mINFO [0m:      	              (5, 0.6327855645877626)],
+server-1   | [92mINFO [0m:      	 'weighted_f1': [(0, 0.011984221243397947),
+server-1   | [92mINFO [0m:      	                 (1, 0.6168734024354474),
+server-1   | [92mINFO [0m:      	                 (2, 0.6492482888712426),
+server-1   | [92mINFO [0m:      	                 (3, 0.6639513081586712),
+server-1   | [92mINFO [0m:      	                 (4, 0.6741184921368372),
+server-1   | [92mINFO [0m:      	                 (5, 0.6872914228294135)]}
+server-1   | [92mINFO [0m:      
+server-1   | total training time: 2.299s
+server-1   |                        precision    recall  f1-score   support
+server-1   | 
+server-1   |              Backdoor     0.6523    0.9073    0.7590      2039
+server-1   |             DDoS_HTTP     0.4419    0.7178    0.5470      2112
+server-1   |             DDoS_ICMP     0.9137    0.9840    0.9475      2818
+server-1   |              DDoS_TCP     0.7682    0.7405    0.7541      2050
+server-1   |              DDoS_UDP     0.8934    0.9424    0.9173      2900
+server-1   |        Fingerprinting     1.0000    0.0900    0.1651       200
+server-1   |                  MITM     1.0000    0.9375    0.9677        80
+server-1   |                Normal     1.0000    1.0000    1.0000      4860
+server-1   |              Password     0.6401    0.1086    0.1857      1998
+server-1   |         Port_Scanning     0.7367    0.9350    0.8241      2014
+server-1   |            Ransomware     0.9725    0.3405    0.5044      2185
+server-1   |         SQL_injection     0.3738    0.4835    0.4217      2062
+server-1   |             Uploading     0.6952    0.1777    0.2831      2054
+server-1   | Vulnerability_scanner     0.6089    0.8531    0.7106      2015
+server-1   |                   XSS     0.4607    0.5574    0.5045      2011
+server-1   | 
+server-1   |              accuracy                         0.7131     31398
+server-1   |             macro avg     0.7438    0.6517    0.6328     31398
+server-1   |          weighted avg     0.7448    0.7131    0.6873     31398
+server-1   | 
+server-1   | qdisc htb 1: root refcnt 9 r2q 10 default 0x99 direct_packets_stat 0 direct_qlen 1000
+server-1   |  Sent 174167 bytes 318 pkt (dropped 0, overlimits 61 requeues 0) 
+server-1   |  backlog 149b 2p requeues 0
+server-1   | qdisc netem 14: parent 1:14 limit 100000 delay 100ms rate 100Mbit seed 3879676025682930975
+server-1   |  Sent 42602 bytes 74 pkt (dropped 0, overlimits 0 requeues 0) 
+server-1   |  backlog 66b 1p requeues 0
+server-1   | qdisc netem 12: parent 1:12 limit 100000 delay 100ms rate 100Mbit seed 4105714006824568679
+server-1   |  Sent 42585 bytes 74 pkt (dropped 0, overlimits 0 requeues 0) 
+server-1   |  backlog 0b 0p requeues 0
+server-1   | qdisc netem 11: parent 1:11 limit 100000 delay 100ms rate 100Mbit seed 16296595349935334008
+server-1   |  Sent 42760 bytes 76 pkt (dropped 0, overlimits 0 requeues 0) 
+server-1   |  backlog 0b 0p requeues 0
+server-1   | qdisc netem 13: parent 1:13 limit 100000 delay 100ms rate 100Mbit seed 1860083396163703580
+server-1   |  Sent 42559 bytes 74 pkt (dropped 0, overlimits 0 requeues 0) 
+server-1   |  backlog 83b 1p requeues 0
+server-1   | 

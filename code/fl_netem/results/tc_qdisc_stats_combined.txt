@@ -1,0 +1,15 @@
+qdisc htb 1: root refcnt 9 r2q 10 default 0x99 direct_packets_stat 0 direct_qlen 1000
+ Sent 173731 bytes 315 pkt (dropped 0, overlimits 61 requeues 0) 
+ backlog 856b 10p requeues 0
+qdisc netem 14: parent 1:14 limit 100000 delay 100ms rate 1Mbit seed 15207306284703668027
+ Sent 42593 bytes 75 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 247b 3p requeues 0
+qdisc netem 12: parent 1:12 limit 100000 delay 100ms rate 1Mbit seed 11580473486886535665
+ Sent 42593 bytes 75 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 181b 2p requeues 0
+qdisc netem 11: parent 1:11 limit 100000 delay 100ms rate 1Mbit seed 11941887763625625315
+ Sent 42461 bytes 73 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 247b 3p requeues 0
+qdisc netem 13: parent 1:13 limit 100000 delay 100ms rate 1Mbit seed 14611683700452805139
+ Sent 42593 bytes 75 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 181b 2p requeues 0
